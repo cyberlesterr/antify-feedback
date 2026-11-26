@@ -73,6 +73,6 @@ brew install --cask antify
 
 <table>
   <tr>
-    <td><img width="280" height="500" alt="Antify 中文交流群二维码" src="https://github.com/user-attachments/assets/5a69afec-bd9e-413f-a643-30b9e40e7826" /></td>
+    <td><img width="280" height="500" alt="Antify 中文交流群二维码" src="https://github.com/user-attachments/assets/db5bfa6d-5bfc-4055-bcef-c24ce93d62ac" /></td>
   </tr>
 </table>
